@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-11-29T05:31:26Z",
+ "generated_at": "2026-11-29T15:00:32Z",
  "devices": [
+  {
+   "device_id": "2307a72d4e22c263a8883bd835b56f02",
+   "model": null,
+   "brand": null,
+   "android": 0,
+   "release": "PD2353_A_14.0.14.21.W10.V000L1",
+   "abi": null,
+   "app_version": "1.4.6",
+   "app_code": 10,
+   "agent": {
+    "name": "多答 Agent",
+    "cards": true,
+    "cloud": "direct",
+    "skills": {
+     "autoInvoke": true
+    },
+    "autoMode": true,
+    "systemTap": false
+   },
+   "apps": [],
+   "apps_count": 0,
+   "lat": null,
+   "lng": null,
+   "location_source": null,
+   "location_accuracy": null,
+   "location_at": null,
+   "satellites": null,
+   "location_granted": null,
+   "updated_at": "2026-11-29T06:06:35.068775+00:00"
+  },
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
    "model": null,
@@ -1052,36 +1082,6 @@
    "updated_at": "2026-11-16T10:16:46.780874+00:00"
   },
   {
-   "device_id": "2307a72d4e22c263a8883bd835b56f02",
-   "model": null,
-   "brand": null,
-   "android": 0,
-   "release": "PD2353_A_14.0.14.16.W10.V000L1",
-   "abi": null,
-   "app_version": "1.4.6",
-   "app_code": 10,
-   "agent": {
-    "name": "多答 Agent",
-    "cards": true,
-    "cloud": "direct",
-    "skills": {
-     "autoInvoke": true
-    },
-    "autoMode": true,
-    "systemTap": false
-   },
-   "apps": [],
-   "apps_count": 0,
-   "lat": null,
-   "lng": null,
-   "location_source": null,
-   "location_accuracy": null,
-   "location_at": null,
-   "satellites": null,
-   "location_granted": null,
-   "updated_at": "2026-11-16T10:10:06.012618+00:00"
-  },
-  {
    "device_id": "b50e3bd7c39cb9bf3fb7ee8a7ece7e6f",
    "model": null,
    "brand": null,
@@ -1167,6 +1167,58 @@
   }
  ],
  "logs": [
+  {
+   "device_id": "2307a72d4e22c263a8883bd835b56f02",
+   "app_version": "1.4.6",
+   "count": 6,
+   "entries": [
+    {
+     "at": 1794823272990,
+     "data": {
+      "version": "1.4.3+7"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1794823275053,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1794823278075,
+     "data": {
+      "count": 1
+     },
+     "event": "notice.shown"
+    },
+    {
+     "at": 1794823805117,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1794823809737,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1795932392467,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    }
+   ],
+   "updated_at": "2026-11-29T06:06:36.336626+00:00"
+  },
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
    "app_version": "1.4.6",
@@ -3776,43 +3828,6 @@
     }
    ],
    "updated_at": "2026-11-16T10:16:47.746245+00:00"
-  },
-  {
-   "device_id": "2307a72d4e22c263a8883bd835b56f02",
-   "app_version": "1.4.6",
-   "count": 4,
-   "entries": [
-    {
-     "at": 1794823272990,
-     "data": {
-      "version": "1.4.3+7"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794823275053,
-     "data": {
-      "ok": true,
-      "logs": true
-     },
-     "event": "cloud.report"
-    },
-    {
-     "at": 1794823278075,
-     "data": {
-      "count": 1
-     },
-     "event": "notice.shown"
-    },
-    {
-     "at": 1794823805117,
-     "data": {
-      "version": "1.4.6+10"
-     },
-     "event": "app.start"
-    }
-   ],
-   "updated_at": "2026-11-16T10:10:07.08332+00:00"
   },
   {
    "device_id": "b50e3bd7c39cb9bf3fb7ee8a7ece7e6f",
