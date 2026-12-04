@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-03T06:11:09Z",
+ "generated_at": "2026-12-04T07:29:58Z",
  "devices": [
+  {
+   "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
+   "model": null,
+   "brand": null,
+   "android": 0,
+   "release": "PKG110_16.0.10.500(CN01)",
+   "abi": null,
+   "app_version": "1.4.6",
+   "app_code": 10,
+   "agent": {
+    "name": "多答 Agent",
+    "cards": true,
+    "cloud": "direct",
+    "skills": {
+     "autoInvoke": false
+    },
+    "autoMode": true,
+    "systemTap": true
+   },
+   "apps": [],
+   "apps_count": 0,
+   "lat": null,
+   "lng": null,
+   "location_source": null,
+   "location_accuracy": null,
+   "location_at": null,
+   "satellites": null,
+   "location_granted": null,
+   "updated_at": "2026-12-04T07:18:56.459249+00:00"
+  },
   {
    "device_id": "2307a72d4e22c263a8883bd835b56f02",
    "model": null,
@@ -30,36 +60,6 @@
    "satellites": null,
    "location_granted": null,
    "updated_at": "2026-11-29T06:06:35.068775+00:00"
-  },
-  {
-   "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
-   "model": null,
-   "brand": null,
-   "android": 0,
-   "release": "PKG110_16.0.10.500(CN01)",
-   "abi": null,
-   "app_version": "1.4.6",
-   "app_code": 10,
-   "agent": {
-    "name": "多答 Agent",
-    "cards": true,
-    "cloud": "direct",
-    "skills": {
-     "autoInvoke": false
-    },
-    "autoMode": true,
-    "systemTap": true
-   },
-   "apps": [],
-   "apps_count": 0,
-   "lat": null,
-   "lng": null,
-   "location_source": null,
-   "location_accuracy": null,
-   "location_at": null,
-   "satellites": null,
-   "location_granted": null,
-   "updated_at": "2026-11-29T03:05:06.413189+00:00"
   },
   {
    "device_id": "10155c3b6a91691ba83f14840a90328a",
@@ -1168,100 +1168,10 @@
  ],
  "logs": [
   {
-   "device_id": "2307a72d4e22c263a8883bd835b56f02",
-   "app_version": "1.4.6",
-   "count": 6,
-   "entries": [
-    {
-     "at": 1794823272990,
-     "data": {
-      "version": "1.4.3+7"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794823275053,
-     "data": {
-      "ok": true,
-      "logs": true
-     },
-     "event": "cloud.report"
-    },
-    {
-     "at": 1794823278075,
-     "data": {
-      "count": 1
-     },
-     "event": "notice.shown"
-    },
-    {
-     "at": 1794823805117,
-     "data": {
-      "version": "1.4.6+10"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794823809737,
-     "data": {
-      "ok": true,
-      "logs": true
-     },
-     "event": "cloud.report"
-    },
-    {
-     "at": 1795932392467,
-     "data": {
-      "version": "1.4.6+10"
-     },
-     "event": "app.start"
-    }
-   ],
-   "updated_at": "2026-11-29T06:06:36.336626+00:00"
-  },
-  {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
    "app_version": "1.4.6",
    "count": 100,
    "entries": [
-    {
-     "at": 1794772328270,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 41628, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794772452964,
-     "data": {
-      "version": "1.4.1+5"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794772453511,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 43614, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794773698346,
-     "data": {
-      "version": "1.4.1+5"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794773699146,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 41136, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
     {
      "at": 1794775915568,
      "data": {
@@ -1971,9 +1881,98 @@
       "version": "1.4.6+10"
      },
      "event": "app.start"
+    },
+    {
+     "at": 1796276111601,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796276133620,
+     "data": {
+      "error": "ClientException with SocketException: Software caused connection abort (OS Error: Software caused connection abort, errno = 103), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 53882, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
+      "proxy": false
+     },
+     "event": "cloud.report.fail"
+    },
+    {
+     "at": 1796365668195,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796365672667,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796368735207,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
     }
    ],
-   "updated_at": "2026-11-29T03:05:07.41444+00:00"
+   "updated_at": "2026-12-04T07:18:59.173154+00:00"
+  },
+  {
+   "device_id": "2307a72d4e22c263a8883bd835b56f02",
+   "app_version": "1.4.6",
+   "count": 6,
+   "entries": [
+    {
+     "at": 1794823272990,
+     "data": {
+      "version": "1.4.3+7"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1794823275053,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1794823278075,
+     "data": {
+      "count": 1
+     },
+     "event": "notice.shown"
+    },
+    {
+     "at": 1794823805117,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1794823809737,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1795932392467,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    }
+   ],
+   "updated_at": "2026-11-29T06:06:36.336626+00:00"
   },
   {
    "device_id": "10155c3b6a91691ba83f14840a90328a",
