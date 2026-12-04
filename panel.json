@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:29:58Z",
+ "generated_at": "2026-12-04T20:17:27Z",
  "devices": [
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
@@ -29,7 +29,7 @@
    "location_at": null,
    "satellites": null,
    "location_granted": null,
-   "updated_at": "2026-12-04T07:18:56.459249+00:00"
+   "updated_at": "2026-12-04T16:32:04.898007+00:00"
   },
   {
    "device_id": "2307a72d4e22c263a8883bd835b56f02",
@@ -1173,50 +1173,6 @@
    "count": 100,
    "entries": [
     {
-     "at": 1794775915568,
-     "data": {
-      "version": "1.4.1+5"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794775916069,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 39400, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794776057308,
-     "data": {
-      "version": "1.4.2+6"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794776057736,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 38590, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794776062646,
-     "data": {
-      "count": 1
-     },
-     "event": "notice.shown"
-    },
-    {
-     "at": 1794777192533,
-     "data": {
-      "version": "1.4.2+6"
-     },
-     "event": "app.start"
-    },
-    {
      "at": 1794777193021,
      "data": {
       "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 44482, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
@@ -1918,9 +1874,54 @@
       "version": "1.4.6+10"
      },
      "event": "app.start"
+    },
+    {
+     "at": 1796368739192,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796376168424,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796376172357,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796400071542,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796400077862,
+     "data": {
+      "error": "ClientException: Software caused connection abort, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_log_upsert",
+      "proxy": false
+     },
+     "event": "cloud.report.fail"
+    },
+    {
+     "at": 1796401922584,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
     }
    ],
-   "updated_at": "2026-12-04T07:18:59.173154+00:00"
+   "updated_at": "2026-12-04T16:32:07.309778+00:00"
   },
   {
    "device_id": "2307a72d4e22c263a8883bd835b56f02",
