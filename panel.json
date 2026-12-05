@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-05T05:56:02Z",
+ "generated_at": "2026-12-05T15:15:28Z",
  "devices": [
+  {
+   "device_id": "19d4fa2e82fe5b186eb4d1a4a85aac20",
+   "model": null,
+   "brand": null,
+   "android": 0,
+   "release": "PKG110_16.0.10.500(CN01)",
+   "abi": null,
+   "app_version": "2.0.0",
+   "app_code": 1,
+   "agent": {
+    "name": "雨林 Agent",
+    "cards": true,
+    "cloud": "direct",
+    "skills": {
+     "autoInvoke": true
+    },
+    "autoMode": true,
+    "systemTap": false
+   },
+   "apps": [],
+   "apps_count": 0,
+   "lat": null,
+   "lng": null,
+   "location_source": null,
+   "location_accuracy": null,
+   "location_at": null,
+   "satellites": null,
+   "location_granted": null,
+   "updated_at": "2026-12-05T09:01:38.598077+00:00"
+  },
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
    "model": null,
@@ -1167,6 +1197,21 @@
   }
  ],
  "logs": [
+  {
+   "device_id": "19d4fa2e82fe5b186eb4d1a4a85aac20",
+   "app_version": "2.0.0",
+   "count": 1,
+   "entries": [
+    {
+     "at": 1796461295999,
+     "data": {
+      "version": "2.0.0+1"
+     },
+     "event": "app.start"
+    }
+   ],
+   "updated_at": "2026-12-05T09:01:39.876893+00:00"
+  },
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
    "app_version": "1.4.6",
