@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:54:27Z",
+ "generated_at": "2026-12-11T08:52:20Z",
  "devices": [
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
@@ -29,7 +29,7 @@
    "location_at": null,
    "satellites": null,
    "location_granted": null,
-   "updated_at": "2026-12-10T01:18:58.040892+00:00"
+   "updated_at": "2026-12-11T07:36:43.365799+00:00"
   },
   {
    "device_id": "2316acea3822e632956435786e033453",
@@ -1203,66 +1203,6 @@
    "count": 100,
    "entries": [
     {
-     "at": 1794797538763,
-     "data": {
-      "version": "1.4.5+9"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794797539191,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 52662, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794798530080,
-     "data": {
-      "version": "1.4.5+9"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794798530777,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 43264, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794799064478,
-     "data": {
-      "version": "1.4.5+9"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794799065008,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 56312, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794809664360,
-     "data": {
-      "version": "1.4.5+9"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794809665369,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 58008, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
      "at": 1794817848933,
      "data": {
       "version": "1.4.5+9"
@@ -1950,9 +1890,69 @@
       "version": "1.4.6+10"
      },
      "event": "app.start"
+    },
+    {
+     "at": 1796865539128,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796958893359,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796958897600,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796959032877,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796959038057,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796961072813,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1796961086396,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1796974600621,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
     }
    ],
-   "updated_at": "2026-12-10T01:18:59.249676+00:00"
+   "updated_at": "2026-12-11T07:36:45.165752+00:00"
   },
   {
    "device_id": "2316acea3822e632956435786e033453",
