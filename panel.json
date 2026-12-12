@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11T08:52:20Z",
+ "generated_at": "2026-12-12T05:03:54Z",
  "devices": [
   {
    "device_id": "8a1f67f2cb3ae45d78c971c437b4d62e",
    "model": null,
    "brand": null,
    "android": 0,
-   "release": "PKG110_16.0.10.500(CN01)",
+   "release": "PKG110_17.0.0.105(CN01)",
    "abi": null,
    "app_version": "1.4.6",
    "app_code": 10,
@@ -29,7 +29,7 @@
    "location_at": null,
    "satellites": null,
    "location_granted": null,
-   "updated_at": "2026-12-11T07:36:43.365799+00:00"
+   "updated_at": "2026-12-12T04:45:40.691377+00:00"
   },
   {
    "device_id": "2316acea3822e632956435786e033453",
@@ -1203,51 +1203,6 @@
    "count": 100,
    "entries": [
     {
-     "at": 1794817848933,
-     "data": {
-      "version": "1.4.5+9"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794817849481,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 56242, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794822669598,
-     "data": {
-      "version": "1.4.5+9"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794822670285,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 34306, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
-     "at": 1794822821856,
-     "data": {
-      "version": "1.4.6+10"
-     },
-     "event": "app.start"
-    },
-    {
-     "at": 1794822822261,
-     "data": {
-      "error": "ClientException with SocketException: Connection reset by peer (OS Error: Connection reset by peer, errno = 104), address = wcnssyiqitugqfmcbdhe.supabase.co, port = 47024, uri=https://wcnssyiqitugqfmcbdhe.supabase.co/rest/v1/rpc/duoda_device_upsert",
-      "proxy": false
-     },
-     "event": "cloud.report.fail"
-    },
-    {
      "at": 1794824359182,
      "data": {
       "version": "1.4.6+10"
@@ -1950,9 +1905,54 @@
       "version": "1.4.6+10"
      },
      "event": "app.start"
+    },
+    {
+     "at": 1796974605790,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1797047503125,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1797047507963,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1797049208668,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
+    },
+    {
+     "at": 1797049212765,
+     "data": {
+      "ok": true,
+      "logs": true
+     },
+     "event": "cloud.report"
+    },
+    {
+     "at": 1797050737175,
+     "data": {
+      "version": "1.4.6+10"
+     },
+     "event": "app.start"
     }
    ],
-   "updated_at": "2026-12-11T07:36:45.165752+00:00"
+   "updated_at": "2026-12-12T04:45:41.971594+00:00"
   },
   {
    "device_id": "2316acea3822e632956435786e033453",
