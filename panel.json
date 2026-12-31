@@ -1,54 +1,7 @@
 {
- "generated_at": "2026-12-30T23:15:00Z",
- "devices": [
-  {
-   "device_id": "0f2b6043bd9458c44881da589bc9e793",
-   "model": null,
-   "brand": null,
-   "android": 0,
-   "release": "PKG110_17.0.0.105(CN01)",
-   "abi": null,
-   "app_version": "1.4.6",
-   "app_code": 10,
-   "agent": {
-    "name": "多答 Agent",
-    "cards": true,
-    "cloud": "direct",
-    "skills": {
-     "autoInvoke": true
-    },
-    "autoMode": true,
-    "systemTap": false
-   },
-   "apps": [],
-   "apps_count": 0,
-   "lat": null,
-   "lng": null,
-   "location_source": null,
-   "location_accuracy": null,
-   "location_at": null,
-   "satellites": null,
-   "location_granted": null,
-   "updated_at": "2026-12-29T15:52:13.602056+00:00"
-  }
- ],
- "logs": [
-  {
-   "device_id": "0f2b6043bd9458c44881da589bc9e793",
-   "app_version": "1.4.6",
-   "count": 1,
-   "entries": [
-    {
-     "at": 1798559532707,
-     "data": {
-      "version": "1.4.6+10"
-     },
-     "event": "app.start"
-    }
-   ],
-   "updated_at": "2026-12-29T15:52:14.313002+00:00"
-  }
- ],
+ "generated_at": "2026-12-31T04:56:41Z",
+ "devices": [],
+ "logs": [],
  "notices": [
   {
    "notice_id": "n-1794794706",
